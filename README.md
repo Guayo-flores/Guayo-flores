@@ -1,13 +1,10 @@
-- 👋 Hola, I’m @Guayo-flores
-- 🏫 I’m studying at ... University of Houston
-- 🌱 I’m majoring in ... Computer Science
-- 😄 I’m looking to collaborate on ... Database projects
-- 📫 How to reach me ... eduardo.cs.flores@gmail.com
-- ⚡ Fun fact: ... I'm a DJ at night
+# Hola, I'm Eduardo Flores!
 
-<!---
-Guayo-flores/Guayo-flores is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
-- 📫 How to reach me ...
-👀
---->
+- 🎓 B.S. in Computer Science | University of Houston '26
+- 💻 Aspiring Software Engineer interested in backend and full-stack development
+- 🛠️ Working with Python, C++, JavaScript, TypeScript, SQL, and React
+- 🚀 Currently building personal projects and exploring new technologies
+- 🤝 Open to collaborating on software development and database projects
+- 🔍 Actively seeking full-time Software Engineering opportunities
+- 📫 Reach me at eduardo.cs.flores@gmail.com
+- 🎧 Fun fact: I design fire alarm systems by day and DJ by night.
